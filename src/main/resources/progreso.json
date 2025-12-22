@@ -1,0 +1,10 @@
+{
+  "studentName": "Sony",
+  "specialty": "Software Engineer",
+  "currentYear": 1,
+  "currentMonth": 1,
+  "currentDay": 1,
+  "completedTasks": [],
+  "progresoPorcentaje": 0,
+  "deudaTecnicaDetectada": "Ninguna"
+}

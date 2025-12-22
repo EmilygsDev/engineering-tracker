@@ -1,0 +1,304 @@
+{
+  "plan_maestro": {
+    "titulo": "Roadmap Java Senior de Clase Mundial (4 Años)",
+    "enfoque": "100% Desarrollo de Software y Ecosistema JVM",
+    "cronograma": {
+      "anio_1": {
+        "mes_1_gestion_de_memoria": {
+          "semana_1": { "dia_1": "Stack vs Heap: Ciclo de vida", "dia_2": "LIFO & Frames", "dia_3": "Bitwise operators", "dia_4": "Recursión", "dia_5": "Simulador de Stack" },
+          "semana_2": { "dia_1": "Garbage Collection (G1)", "dia_2": "ZGC y Shenandoah", "dia_3": "Memoria Off-heap", "dia_4": "Memory Leaks", "dia_5": "Lab: JVisualVM" },
+          "semana_3": { "dia_1": "Pass-by-value vs Reference", "dia_2": "Inmutabilidad", "dia_3": "String Pool", "dia_4": "Try-with-resources", "dia_5": "Refactorización" },
+          "semana_4": { "dia_1": "Optimización de bucles", "dia_2": "Profiling", "dia_3": "Heap Dumps", "dia_4": "WeakReferences", "dia_5": "Hito: Certificación Memoria" }
+        },
+        "mes_2_oop_y_diseño": {
+          "semana_1": { "dia_1": "Lifecycle de Objetos", "dia_2": "Encapsulamiento", "dia_3": "Herencia vs Composición", "dia_4": "Abstract vs Interfaces", "dia_5": "Proyecto: Lógica Pura" },
+          "semana_2": { "dia_1": "Polimorfismo", "dia_2": "Casting Seguro", "dia_3": "Sealed Classes", "dia_4": "Records", "dia_5": "Lab: Jerarquías" },
+          "semana_3": { "dia_1": "Inner/Static Classes", "dia_2": "Strategy con Lambdas", "dia_3": "SOLID: SRP/OCP", "dia_4": "SOLID: LSP/ISP/DIP", "dia_5": "Hito: Refactorización SOLID" },
+          "semana_4": { "dia_1": "Factory y Singleton", "dia_2": "Observer y Decorator", "dia_3": "Cohesión/Acoplamiento", "dia_4": "ArchUnit", "dia_5": "Evaluación: Diseño" }
+        },
+        "mes_3_java_collections_internals": {
+          "semana_1": { "dia_1": "Iterable vs Iterator", "dia_2": "List: ArrayList vs LinkedList", "dia_3": "Vector y Stack (Legacy)", "dia_4": "Big O en Listas", "dia_5": "Lab: Custom List Implementation" },
+          "semana_2": { "dia_1": "Set: HashSet internals", "dia_2": "TreeSet y SortedSet", "dia_3": "LinkedHashSet", "dia_4": "Equals y HashCode Contract", "dia_5": "Lab: Collision Handling" },
+          "semana_3": { "dia_1": "Map: HashMap internals", "dia_2": "TreeMap y Red-Black Trees", "dia_3": "ConcurrentHashMap", "dia_4": "WeakHashMap", "dia_5": "Desafío: Map Performance Tuning" },
+          "semana_4": { "dia_1": "Collections Utility Class", "dia_2": "Streams vs Collections", "dia_3": "Spliterators", "dia_4": "Fail-fast vs Fail-safe", "dia_5": "Hito: Master en Estructuras" }
+        },
+        "mes_4_programacion_funcional": {
+          "semana_1": { "dia_1": "Functional Interfaces", "dia_2": "@FunctionalInterface", "dia_3": "Target Typing", "dia_4": "Method References", "dia_5": "Lab: Predicate/Consumer/Supplier" },
+          "semana_2": { "dia_1": "Stream Pipeline (Source/Intermediate/Terminal)", "dia_2": "Filter/Map/FlatMap", "dia_3": "Reduce y Collect", "dia_4": "Parallel Streams", "dia_5": "Lab: Procesamiento Masivo" },
+          "semana_3": { "dia_1": "Optional API deep dive", "dia_2": "Optional vs Null", "dia_3": "Currying en Java", "dia_4": "Monads Concept", "dia_5": "Refactorización: Código sin Nulls" },
+          "semana_4": { "dia_1": "Custom Collectors", "dia_2": "GroupingBy y PartitioningBy", "dia_3": "Lazy Evaluation", "dia_4": "Infinite Streams", "dia_5": "Hito: Java Funcional" }
+        },
+        "mes_5_multithreading_y_concurrencia": {
+          "semana_1": { "dia_1": "Threads y Runnable", "dia_2": "Thread Lifecycle", "dia_3": "Race Conditions", "dia_4": "Synchronized blocks", "dia_5": "Lab: Bank Transfer Race" },
+          "semana_2": { "dia_1": "Volatile keyword", "dia_2": "Wait/Notify/NotifyAll", "dia_3": "Deadlocks/Starvation", "dia_4": "Atomic variables", "dia_5": "Lab: Producer-Consumer" },
+          "semana_3": { "dia_1": "ExecutorService", "dia_2": "ThreadPools (Fixed/Cached)", "dia_3": "Future vs CompletableFuture", "dia_4": "Fork/Join Framework", "dia_5": "Desafío: Web Scraper Multihilo" },
+          "semana_4": { "dia_1": "Virtual Threads (Java 21)", "dia_2": "Structured Concurrency", "dia_3": "ReentrantLock", "dia_4": "CountDownLatch/CyclicBarrier", "dia_5": "Hito: Concurrencia Senior" }
+        },
+        "mes_6_java_io_y_nio_arquitectura_de_datos": {
+          "semana_1": { "dia_1": "File System & Path API", "dia_2": "InputStream vs Reader", "dia_3": "Buffered Streams performance", "dia_4": "Serialization & UID", "dia_5": "Lab: Serializador de Objetos a Disco" },
+          "semana_2": { "dia_1": "NIO Channels & Buffers", "dia_2": "Non-blocking I/O concepts", "dia_3": "Selectors & Event Driven I/O", "dia_4": "Memory Mapped Files", "dia_5": "Lab: High Performance File Copier" },
+          "semana_3": { "dia_1": "Working with JSON (Jackson/Gson)", "dia_2": "XML Processing (StAX/JAXB)", "dia_3": "CSV Parsing avanzado", "dia_4": "YAML Configuration management", "dia_5": "Lab: Data Format Converter" },
+          "semana_4": { "dia_1": "ZIP & Compression Streams", "dia_2": "WatchService (File monitoring)", "dia_3": "Direct Buffers vs Heap Buffers", "dia_4": "Scanner vs Console API", "dia_5": "Hito: Master en Data Streaming" }
+        },
+        "mes_7_networking_y_comunicaciones": {
+          "semana_1": { "dia_1": "TCP/IP Fundamentals para Devs", "dia_2": "ServerSocket & Socket", "dia_3": "Multi-threaded Server patterns", "dia_4": "Timeouts & Keep-alive", "dia_5": "Lab: Chat Server Multi-usuario" },
+          "semana_2": { "dia_1": "UDP Datagrams & Multicast", "dia_2": "HTTP Client API (Java 11+)", "dia_3": "Sync vs Async HTTP Requests", "dia_4": "Handling Headers & Cookies", "dia_5": "Lab: Cliente de API REST sin librerías" },
+          "semana_3": { "dia_1": "WebSockets bi-direccionales", "dia_2": "SSL/TLS en Java (JSSE)", "dia_3": "Certificados y KeyStores", "dia_4": "Proxies y Autenticación de red", "dia_5": "Lab: Secure File Transfer" },
+          "semana_4": { "dia_1": "DNS Lookup API", "dia_2": "URL & URI class internals", "dia_3": "Network Interface API", "dia_4": "GZIP Compression en Red", "dia_5": "Hito: Java Network Engineer" }
+        },
+        "mes_8_reflection_annotations_y_runtime": {
+          "semana_1": { "dia_1": "Class Object & Type introspection", "dia_2": "Inspección de campos y métodos", "dia_3": "Invocación dinámica de métodos", "dia_4": "Acceso a constructores privados", "dia_5": "Lab: Mini IoC Container (Inyección manual)" },
+          "semana_2": { "dia_1": "Custom Annotations (@Target, @Retention)", "dia_2": "Annotation Processing at Runtime", "dia_3": "RetentionPolicy: Source vs Class vs Runtime", "dia_4": "Inherited Annotations", "dia_5": "Lab: Framework de Validación por Anotaciones" },
+          "semana_3": { "dia_1": "Dynamic Proxies (java.lang.reflect.Proxy)", "dia_2": "InvocationHandlers", "dia_3": "CGLIB vs JDK Proxies", "dia_4": "Method Handles API", "dia_5": "Lab: Logger Automático con Proxies" },
+          "semana_4": { "dia_1": "Java Modules (Project Jigsaw)", "dia_2": "Exports vs Opens en módulos", "dia_3": "ServiceLoader API", "dia_4": "Variable Handles", "dia_5": "Hito: Master en Meta-programación" }
+        },
+        "mes_9_unit_testing_y_calidad_de_software": {
+          "semana_1": { "dia_1": "JUnit 5 Lifecycle (@Before/@After)", "dia_2": "Assertions & Assumptions", "dia_3": "Parameterized Tests (@ValueSource)", "dia_4": "Nested Tests y DisplayNames", "dia_5": "Lab: Suite de Pruebas para un Algoritmo" },
+          "semana_2": { "dia_1": "Mocking con Mockito", "dia_2": "@Mock, @Spy, @Captor", "dia_3": "Stubbing & Verification", "dia_4": "BDD Style (Given/When/Then)", "dia_5": "Lab: Mockeando Servicios Externos" },
+          "semana_3": { "dia_1": "Test Driven Development (TDD) Cycle", "dia_2": "Red-Green-Refactor", "dia_3": "Integration Testing", "dia_4": "TestContainers (Docker en tests)", "dia_5": "Lab: TDD para un Carrito de Compras" },
+          "semana_4": { "dia_1": "Code Coverage (JaCoCo)", "dia_2": "Mutation Testing (PITest)", "dia_3": "AssertJ Fluent Assertions", "dia_4": "Property-based Testing", "dia_5": "Hito: QA Mindset Senior" }
+        },
+        "mes_10_clean_code_y_arquitectura_de_sistemas": {
+          "semana_1": { "dia_1": "Naming Conventions & Clarity", "dia_2": "Small Methods & Single Responsibility", "dia_3": "Error Handling: Checked vs Unchecked", "dia_4": "The Boy Scout Rule", "dia_5": "Lab: Refactorización de 'Spaghetti Code'" },
+          "semana_2": { "dia_1": "DRY (Don't Repeat Yourself)", "dia_2": "KISS (Keep It Simple)", "dia_3": "YAGNI (You Ain't Gonna Need It)", "dia_4": "Composition over Inheritance", "dia_5": "Lab: Aplicando Principios de Diseño" },
+          "semana_3": { "dia_1": "Domain Driven Design (DDD) Basics", "dia_2": "Entities vs Value Objects", "dia_3": "Repositories & Services", "dia_4": "Layered Architecture", "dia_5": "Proyecto: Diseño de Dominio Bancario" },
+          "semana_4": { "dia_1": "Design Patterns: Builder & Prototype", "dia_2": "Design Patterns: Template Method", "dia_3": "Code Review Best Practices", "dia_4": "Static Analysis Tools (SonarQube/Checkstyle)", "dia_5": "Hito: Arquitecto de Código Limpio" }
+        },
+        "mes_11_jvm_internals_y_performance_tuning": {
+          "semana_1": { "dia_1": "ClassLoader Hierarchy: Bootstrap, Extension, Application", "dia_2": "Custom ClassLoaders y Parent Delegation Model", "dia_3": "Bytecode Structure: Análisis de archivos .class", "dia_4": "Constant Pool internals", "dia_5": "Concepto Nivel Dios: Runtime Constant Pool Resolution" },
+          "semana_2": { "dia_1": "JIT Compiler: C1 vs C2 (Tiered Compilation)", "dia_2": "Inlining y Loop Unrolling", "dia_3": "Escape Analysis y Scalar Replacement", "dia_4": "Intrinsic Methods en la JVM", "dia_5": "Concepto Nivel Dios: On-Stack Replacement (OSR)" },
+          "semana_3": { "dia_1": "SafePoints y SafeRegion en threads", "dia_2": "Stop-the-world: Causas de baja latencia", "dia_3": "Metaspace vs PermGen (Memory mapping)", "dia_4": "Compressed Oops (Ordinary Object Pointers)", "dia_5": "Concepto Nivel Dios: False Sharing y @Contended" },
+          "semana_4": { "dia_1": "JNI (Java Native Interface) internals", "dia_2": "Foreign Function & Memory API (Project Panama)", "dia_3": "JVM Flags críticos para Senior Performance", "dia_4": "AOT (Ahead-of-Time) Compilation", "dia_5": "Hito: Arquitecto de la Máquina Virtual" }
+        },
+        "mes_12_arquitectura_core_y_paradigmas_avanzados": {
+          "semana_1": { "dia_1": "Memory Model (JMM): Happens-before relationship", "dia_2": "Acquire/Release Semantics", "dia_3": "Memory Barriers (Fences)", "dia_4": "Instruction Reordering por CPU vs Compiler", "dia_5": "Concepto Nivel Dios: Sequential Consistency" },
+          "semana_2": { "dia_1": "Data-Oriented Programming en Java", "dia_2": "Pattern Matching para Switch e Instanceof", "dia_3": "Estrategias de Serialización: Kryo vs Protobuf vs Java", "dia_4": "Compact Strings e Indify String Concatenation", "dia_5": "Concepto Nivel Dios: Object Layout e Inmortalidad de Objetos" },
+          "semana_3": { "dia_1": "Strong, Soft, Weak y Phantom References deep dive", "dia_2": "Reference Queues para limpieza de recursos", "dia_3": "The Double-Checked Locking Problem", "dia_4": "Lazy Initialization patterns seguros", "dia_5": "Concepto Nivel Dios: Lock Elision y Biased Locking" },
+          "semana_4": { "dia_1": "Paradigma de Programación de Sistemas en Java", "dia_2": "Optimización de Algoritmos para L1/L2 Cache", "dia_3": "Análisis de Assembly generado por JIT (jitwatch)", "dia_4": "Estructuras de datos mecánicamente simpáticas", "dia_5": "Hito Final: Graduación en Cimientos Nivel Dios" }
+        }
+      },
+      "anio_2_ecosistema_spring_y_persistencia": {
+        "mes_1_spring_core_internals": {
+          "semana_1": { "dia_1": "BeanFactory vs ApplicationContext", "dia_2": "BeanDefinitionRegistry e inyección", "dia_3": "Bean Lifecycle: Callback interfaces", "dia_4": "Aware Interfaces y acoplamiento al framework", "dia_5": "Custom BeanPostProcessors e instanciación personalizada" },
+          "semana_2": { "dia_1": "Dependency Injection: Constructor vs Field injection", "dia_2": "Resolución de dependencias circulares y ObjectFactory", "dia_3": "Scopes: Singleton, Prototype y Custom Scopes", "dia_4": "PropertySources y Environment abstraction", "dia_5": "BeanFactoryPostProcessor y manipulación de definiciones" },
+          "semana_3": { "dia_1": "AOP: JDK Dynamic Proxies vs CGLIB", "dia_2": "Pointcut Expressions y Advisor components", "dia_3": "JoinPoints y Advice types (Before, After, Around)", "dia_4": "Introductions y Mixins en AOP", "dia_5": "Load Time Weaving (LTW) con AspectJ" },
+          "semana_4": { "dia_1": "ApplicationEvents y Multicasting", "dia_2": "Spring Expression Language (SpEL) Internals", "dia_3": "Profiles jerárquicos y @Conditional", "dia_4": "Resource Loader y abstracción de protocolos", "dia_5": "Hito: Especialista en Arquitectura de Contenedores IoC" }
+        },
+        "mes_2_hibernate_y_jpa_profundo": {
+          "semana_1": { "dia_1": "Persistence Context y First Level Cache", "dia_2": "Lifecycle de Entidades: Managed vs Detached", "dia_3": "Mecanismo de Dirty Checking", "dia_4": "FlushStrategy y sincronización con DB", "dia_5": "Bytecode Enhancement y Proxying en Hibernate" },
+          "semana_2": { "dia_1": "Relaciones: ManyToOne y OneToMany internals", "dia_2": "Estrategias de Herencia: Single Table vs Joined", "dia_3": "CascadeTypes y Orphan Removal", "dia_4": "Mapeo de tipos complejos con @AttributeConverter", "dia_5": "Transactional Write-behind y gestión de la sesión" },
+          "semana_3": { "dia_1": "N+1 Problem: Join Fetch y Entity Graphs", "dia_2": "Second Level Cache (L2): Ehcache y Redis", "dia_3": "Query Plan Cache y optimización de sentencias", "dia_4": "Pagination y Sorting a nivel de base de datos", "dia_5": "StatelessSession para procesamiento de alto rendimiento" },
+          "semana_4": { "dia_1": "Optimistic vs Pessimistic Locking", "dia_2": "Auditoría de datos con Envers", "dia_3": "Multitenancy: Database vs Schema approach", "dia_4": "Criteria API Metamodel", "dia_5": "Hito: Master en Persistencia y Optimización de Datos" }
+        },
+        "mes_3_spring_data_y_transacciones": {
+          "semana_1": { "dia_1": "Spring Data Repository Proxy mechanism", "dia_2": "Query Derivation e internals de parseo", "dia_3": "Projections: Interface-based vs Class-based", "dia_4": "QueryDSL e integración de tipos seguros", "dia_5": "Custom Repository Implementations y fragmentos de código" },
+          "semana_2": { "dia_1": "Transaction Management: @Transactional internals", "dia_2": "Propagation: REQUIRED vs REQUIRES_NEW", "dia_3": "Isolation Levels: Dirty Read y Phantom Read", "dia_4": "Rollback Rules y Unchecked Exceptions", "dia_5": "Transaction Synchronization Manager y Hooks" },
+          "semana_3": { "dia_1": "Spring Data JDBC vs JPA: Diferencias de modelo", "dia_2": "Auditing: @CreatedBy y @LastModifiedDate", "dia_3": "Soft Deletes y Filter annotations", "dia_4": "Multiple DataSources: Configuración y ruteo", "dia_5": "Gestión de Transacciones Distribuidas y JTA" },
+          "semana_4": { "dia_1": "Batch Processing con Spring Data", "dia_2": "Flyway y Liquibase: Versionado de esquemas", "dia_3": "Integración de NoSQL con Spring Data", "dia_4": "Spring Data REST internals", "dia_5": "Hito: Experto en Transaccionalidad e Integridad de Datos" }
+        },
+        "mes_4_spring_web_y_protocolos": {
+          "semana_1": { "dia_1": "DispatcherServlet y HandlerMapping lifecycle", "dia_2": "ArgumentResolvers y ReturnValueHandlers", "dia_3": "MessageConverters y Jackson Customization", "dia_4": "Interceptors vs Filters vs AOP", "dia_5": "Custom Controller Advice y Error Handling global" },
+          "semana_2": { "dia_1": "Content Negotiation: Accept Headers y Extensions", "dia_2": "Async Request Processing y WebAsyncTask", "dia_3": "Multipart Handling y Streaming de archivos", "dia_4": "CORS (Cross-Origin Resource Sharing) Internals", "dia_5": "ResponseBodyAdvice y manipulación de respuestas binarias" },
+          "semana_3": { "dia_1": "REST Maturity Model (HATEOAS)", "dia_2": "API Versioning: URI vs Header vs Media Type", "dia_3": "OpenAPI y Swagger Specification internals", "dia_4": "Server-Sent Events (SSE) en Spring MVC", "dia_5": "Diseño de APIs de Grado Industrial y Seguridad" },
+          "semana_4": { "dia_1": "HTTP/2 y protocolos de red modernos", "dia_2": "Etags y Cache-Control headers", "dia_3": "RestTemplate vs WebClient (Intro)", "dia_4": "Servlet Container Tuning (Tomcat/Undertow)", "dia_5": "Hito: Arquitecto de Servicios Web y Comunicaciones" }
+        },
+        "mes_5_spring_boot_y_autoconfiguracion": {
+          "semana_1": { "dia_1": "Spring Boot Starters: Funcionamiento interno", "dia_2": "@EnableAutoConfiguration y @SpringBootApplication", "dia_3": "SpringFactoriesLoader y spring.factories", "dia_4": "@ConditionalOnClass y @ConditionalOnMissingBean", "dia_5": "Custom Starters y mecanismos de autoconfiguración" },
+          "semana_2": { "dia_1": "Lifecycle del ApplicationContext en Boot", "dia_2": "ApplicationRunners vs CommandLineRunners", "dia_3": "Personalización de Banner y Startup log", "dia_4": "Externalized Configuration: ConfigData e Import", "dia_5": "FailureAnalyzers y diagnóstico de errores de arranque" },
+          "semana_3": { "dia_1": "Embedded Containers internals (Tomcat/Jetty)", "dia_2": "Graceful Shutdown patterns", "dia_3": "Spring Boot Actuator: Endpoints personalizados", "dia_4": "Micrometer: Métricas de negocio y de sistema", "dia_5": "Custom HealthIndicators y métricas dimensionales" },
+          "semana_4": { "dia_1": "DevTools: Hot Swapping e internals", "dia_2": "Lombok: AST Transformation e impacto en compilación", "dia_3": "Profiles jerárquicos y herencia de propiedades", "dia_4": "Testing en Boot: @SpringBootTest y @MockBean", "dia_5": "Hito: Master en Infraestructura de Spring Boot" }
+        },
+        "mes_6_spring_security_y_filtros": {
+          "semana_1": { "dia_1": "DelegatingFilterProxy y FilterChainProxy", "dia_2": "SecurityFilterChain y orden de ejecución", "dia_3": "AuthenticationManager vs AuthenticationProvider", "dia_4": "UserDetails vs UserDetailsService internals", "dia_5": "Custom AuthenticationProviders y MFA integration" },
+          "semana_2": { "dia_1": "Authorization: FilterSecurityInterceptor", "dia_2": "Access Decision Managers y Voters", "dia_3": "Method Security: Proxy vs AspectJ", "dia_4": "Securing Non-Web Layers", "dia_5": "ACL (Access Control Lists) y seguridad a nivel de registro" },
+          "semana_3": { "dia_1": "Concurrent Session Control", "dia_2": "Session Fixation Protection", "dia_3": "CSRF: Token Repository vs Cookie", "dia_4": "CORS: Security Filter vs MVC Config", "dia_5": "Remember-Me Services y Persistent Token Repositories" },
+          "semana_4": { "dia_1": "Encoder: BCrypt internals y Salting", "dia_2": "Custom Logout Handlers", "dia_3": "Security Context Propagation en hilos", "dia_4": "HATEOAS + Security", "dia_5": "Hito: Especialista en Seguridad de Aplicaciones Java" }
+        },
+        "mes_7_oauth2_y_openid_connect": {
+          "semana_1": { "dia_1": "Roles OAuth2: Resource Owner, Client, Auth Server", "dia_2": "Grant Types y flujos de autorización", "dia_3": "Authorization Code Flow con PKCE", "dia_4": "Scopes vs Authorities", "dia_5": "Implementación de Authorization Server con Spring Security" },
+          "semana_2": { "dia_1": "JWT: Estructura, Firma (JWS) y Encriptación (JWE)", "dia_2": "Validación de JWT: JWK y nimbus-jose-jwt", "dia_3": "OIDC: ID Token y UserInfo Endpoint", "dia_4": "Token Introspection vs Revocation", "dia_5": "Stateless Security con JWT y almacenamiento en Redis" },
+          "semana_3": { "dia_1": "Resource Server: Configuración y Validadores", "dia_2": "Opaque Tokens vs Transparent Tokens", "dia_3": "Multi-tenancy en OAuth2", "dia_4": "Social Login e internals de federación", "dia_5": "Custom JWT Claims Extractor y transformadores de autoridades" },
+          "semana_4": { "dia_1": "Spring Cloud Security Gateway", "dia_2": "Token Relay Pattern", "dia_3": "Security en entornos distribuidos", "dia_4": "OAuth2 Client Registration y AuthorizedClient", "dia_5": "Hito: Master en Identity & Access Management (IAM)" }
+        },
+        "mes_8_programacion_reactiva_con_reactor": {
+          "semana_1": { "dia_1": "El Manifiesto Reactivo y Message Driven", "dia_2": "Reactive Streams API: Publishers y Subscribers", "dia_3": "Flux vs Mono: Semántica profunda", "dia_4": "Operadores: Map, Filter, FlatMap, Zip", "dia_5": "Hot vs Cold Publishers e internals de suscripción" },
+          "semana_2": { "dia_1": "Backpressure: Estrategias de control de flujo", "dia_2": "Schedulers: Parallel, Elastic, Single", "dia_3": "Threading Model en Project Reactor", "dia_4": "PublishOn vs SubscribeOn internals", "dia_5": "Context Propagation en flujos asíncronos" },
+          "semana_3": { "dia_1": "Error Handling: onErrorResume y Retries", "dia_2": "Exponential Backoff y jitter", "dia_3": "Debugging: Hooks y Reactor Debug Agent", "dia_4": "StepVerifier y testing reactivo", "dia_5": "Creación de operadores personalizados y optimización de flujos" },
+          "semana_4": { "dia_1": "Sink API y emisión programática", "dia_2": "ConnectableFlux y Multicasting", "dia_3": "Transform vs Compose", "dia_4": "Optimización de memoria en flujos reactivos", "dia_5": "Hito: Experto en Programación Reactiva Senior" }
+        },
+        "mes_9_webflux_y_acceso_a_datos_reactivo": {
+          "semana_1": { "dia_1": "Netty e internals del Event Loop", "dia_2": "Single Thread Multi-Connection model", "dia_3": "Annotated Controllers en WebFlux", "dia_4": "Functional Endpoints: Routers y Handlers", "dia_5": "Interoperabilidad con Coroutines y flujos no bloqueantes" },
+          "semana_2": { "dia_1": "R2DBC: Drivers reactivos e internals", "dia_2": "DatabaseClient y R2dbcRepository", "dia_3": "Reactive Transactions e integridad", "dia_4": "Optimización de pools reactivos", "dia_5": "Streaming de datos binarios y Backpressure en red" },
+          "semana_3": { "dia_1": "WebClient: Requests asíncronos y no bloqueantes", "dia_2": "Exchange Strategies y Codecs", "dia_3": "Circuit Breaker reactivo con Resilience4j", "dia_4": "Load Balancing en el lado del cliente", "dia_5": "Custom Reactive Exchange Filters para monitoreo" },
+          "semana_4": { "dia_1": "Seguridad Reactiva: ServerHttpSecurity", "dia_2": "Reactive Security Context", "dia_3": "Performance Tuning en Netty para producción", "dia_4": "Manejo de estados en aplicaciones reactivas", "dia_5": "Hito: Full-Stack Reactive Java Developer" }
+        },
+        "mes_10_mensajeria_y_event_driven_design": {
+          "semana_1": { "dia_1": "JMS Internals y protocolos de mensajería", "dia_2": "Queues vs Topics: Semántica de entrega", "dia_3": "Redis/Caffeine como capas de abstracción", "dia_4": "Cache Eviction y consistencia eventual", "dia_5": "Estrategias Cache-aside y Write-through en sistemas de alta carga" },
+          "semana_2": { "dia_1": "RabbitMQ: Exchanges, Bindings y ruteo", "dia_2": "AMQP Protocol e internals de red", "dia_3": "Confirmaciones y Acknowledgments de consumidor", "dia_4": "Spring AMQP y RabbitTemplate", "dia_5": "Dead Letter Exchanges (DLX) y lógica de reintentos avanzados" },
+          "semana_3": { "dia_1": "Kafka: Topics, Partitions y Offsets", "dia_2": "Consumer Groups y Rebalancing", "dia_3": "Spring Kafka e internals de KafkaTemplate", "dia_4": "Avro Serialization y Schema Registry", "dia_5": "Idempotent Producers y semántica Exactly-once" },
+          "semana_4": { "dia_1": "Spring Cloud Stream y abstracción de Binders", "dia_2": "Estrategias de particionamiento de eventos", "dia_3": "Conceptos de Event Sourcing", "dia_4": "Integración de eventos con WebSockets", "dia_5": "Hito: Arquitecto de Sistemas Basados en Eventos" }
+        },
+        "mes_11_observabilidad_y_calidad_senior": {
+          "semana_1": { "dia_1": "TestContainers y ciclo de vida en Docker", "dia_2": "Dynamic Property Source en integración", "dia_3": "WireMock y simulación de fallos de red", "dia_4": "Integration Tests de persistencia avanzada", "dia_5": "Detección y mitigación de Flaky Tests en pipelines" },
+          "semana_2": { "dia_1": "Property-based Testing con Jqwik", "dia_2": "Mutation Testing e internals de PITest", "dia_3": "ArchUnit: Reglas de arquitectura como código", "dia_4": "Performance Testing con JMeter/Gatling", "dia_5": "Consumer-Driven Contracts con Spring Cloud Contract" },
+          "semana_3": { "dia_1": "OpenTelemetry y Micrometer Tracing", "dia_2": "Context Propagation distribuida", "dia_3": "Log Aggregation e internals de indexación", "dia_4": "Prometheus y Grafana para observabilidad", "dia_5": "Distributed Tracing avanzado con Brave y Zipkin" },
+          "semana_4": { "dia_1": "Profiling con Java Flight Recorder", "dia_2": "Análisis de Flame Graphs en Spring", "dia_3": "JVM Tuning específico para microservicios", "dia_4": "SRE: Límites de recursos y cuotas", "dia_5": "Hito: Senior Software Reliability Engineer" }
+        },
+        "mes_12_arquitectura_y_patrones_avanzados": {
+          "semana_1": { "dia_1": "Hexagonal Architecture: Puertos y Adaptadores", "dia_2": "Clean Architecture: Reglas de dependencia", "dia_3": "Screaming Architecture y legibilidad", "dia_4": "Abstracción de infraestructura", "dia_5": "Refactorización de Monolitos a arquitecturas desacopladas" },
+          "semana_2": { "dia_1": "DDD: Strategic Mapping y Bounded Contexts", "dia_2": "Ubiquitous Language y Context Maps", "dia_3": "Aggregates e invariantes de negocio", "dia_4": "Root Entities y Value Objects", "dia_5": "Domain Events vs Integration Events: Consistencia eventual" },
+          "semana_3": { "dia_1": "Domain Services vs Application Services", "dia_2": "Rich Domain Model vs Anemic Model", "dia_3": "Manejo de errores de dominio", "dia_4": "Repositorios en DDD", "dia_5": "CQRS: Command Query Responsibility Segregation" },
+          "semana_4": { "dia_1": "Patrones de Integración Empresarial (EIP)", "dia_2": "Documentación C4 Model", "dia_3": "Architecture Decision Records (ADR)", "dia_4": "Diseño de sistemas para alta disponibilidad", "dia_5": "Hito Final Año 2: Arquitecto de Software Java Senior" }
+        }
+      },
+      "anio_3_maestria_data_security_y_frontend": {
+        "mes_1_sql_internals_y_optimizacion_avanzada": {
+          "semana_1": { "dia_1": "Relational Theory: Formas normales superiores (BCNF, 4NF, 5NF)", "dia_2": "Motores de almacenamiento: B-Trees vs LSM Trees", "dia_3": "Query Planner: Estadísticas de nodos y estimación de costos", "dia_4": "Índices avanzados: Partial, Expression y Covering Indexes", "dia_5": "Análisis de Execution Plans: EXPLAIN ANALYZE y cuellos de botella" },
+          "semana_2": { "dia_1": "Transacciones ACID: Internals de Write-Ahead Logging (WAL)", "dia_2": "MVCC (Multi-Version Concurrency Control) e internals de PostgreSQL", "dia_3": "Anomalías de escritura: Write Skew, Lost Updates y Read Phenomena", "dia_4": "Locking: Advisory Locks vs Table Locks vs Row Locks", "dia_5": "Deadlock Detection y algoritmos de resolución en el motor de DB" },
+          "semana_3": { "dia_1": "Common Table Expressions (CTE) y recursividad en SQL", "dia_2": "Window Functions: Framing, Partitioning y Sliding Windows", "dia_3": "Procedimientos almacenados vs Lógica en App: Impacto en latencia", "dia_4": "Vistas Materializadas y estrategias de refresco incremental", "dia_5": "Optimización de Joins: Hash Join vs Nested Loop vs Merge Join" },
+          "semana_4": { "dia_1": "Partitioning de tablas (Declarative vs Inheritance) y Sharding", "dia_2": "Full-Text Search: Índices GIN, GiST y búsqueda fonética", "dia_3": "JSONB e indexación de documentos en entornos relacionales", "dia_4": "Estrategias de Backup: WAL Archiving y Point-in-Time Recovery (PITR)", "dia_5": "Hito: Master en SQL Internals y Optimización de Datos" }
+        },
+        "mes_2_ciberseguridad_y_criptografia_aplicada": {
+          "semana_1": { "dia_1": "Protocolo TLS/SSL: Handshake, Ciphers y TLS 1.3 internals", "dia_2": "Criptografía Simétrica (AES) vs Asimétrica (RSA/ECC)", "dia_3": "Algoritmos de Hashing: De SHA-256 a Argon2 (Memory-hard)", "dia_4": "Public Key Infrastructure (PKI) y gestión de CAs", "dia_5": "Firmas Digitales y HMAC (Message Authentication Codes)" },
+          "semana_2": { "dia_1": "OAuth2 Deep Dive: Proof Key for Code Exchange (PKCE) profundo", "dia_2": "OpenID Connect (OIDC): El rol del ID Token y UserInfo", "dia_3": "JWT Security: JWS (Signature) vs JWE (Encryption)", "dia_4": "Security Headers: CSP, HSTS, X-Frame-Options avanzado", "dia_5": "Implementación de Zero Trust Architecture en microservicios" },
+          "semana_3": { "dia_1": "Mitigación de OWASP Top 10: Inyección y XSS avanzado", "dia_2": "Cross-Site Request Forgery (CSRF) en entornos Stateless", "dia_3": "Broken Access Control y escalada de privilegios", "dia_4": "Insecure Deserialization y ataques a nivel de JVM/Serialization", "dia_5": "Rate Limiting avanzado: Algoritmos Token Bucket y Leaky Bucket" },
+          "semana_4": { "dia_1": "Gestión de secretos: HashiCorp Vault internals y ruteo", "dia_2": "Auditoría de seguridad y SIEM integration", "dia_3": "Software Composition Analysis (SCA) y CVE scanning", "dia_4": "Pentesting automatizado de APIs (OWASP ZAP/Burp)", "dia_5": "Hito: Arquitecto de Ciberseguridad y Sistemas Defensivos" }
+        },
+        "mes_3_react_y_typescript_arquitectura_frontend": {
+          "semana_1": { "dia_1": "Virtual DOM vs Real DOM: Algoritmo de Reconciliación", "dia_2": "React Fiber: Priorización de renderizado y Scheduler", "dia_3": "TypeScript avanzado: Generics, Mapped Types y Conditional Types", "dia_4": "Hooks Internals: ¿Cómo gestiona React el Fiber Tree?", "dia_5": "Custom Hooks y abstracción de lógica de negocio compleja" },
+          "semana_2": { "dia_1": "State Management: Context API vs Redux Toolkit internals", "dia_2": "Middlewares en el cliente: Redux Saga vs Thunks", "dia_3": "Optimización: React.memo, useMemo y useCallback internals", "dia_4": "Code Splitting, Lazy Loading y Suspense for Data Fetching", "dia_5": "Profiling de la UI: Identificación y resolución de Re-renders" },
+          "semana_3": { "dia_1": "Data Fetching: TanStack Query (React Query) e internals de caché", "dia_2": "Cache Invalidation, Stale-while-revalidate y Optimistic Updates", "dia_3": "Manejo de formularios: React Hook Form + Zod/Yup validation", "dia_4": "Arquitectura Feature-based (FSD) en aplicaciones React", "dia_5": "Server Side Rendering (SSR) vs Static Site Generation (SSG)" },
+          "semana_4": { "dia_1": "Error Boundaries y resiliencia de la interfaz", "dia_2": "Testing de componentes: React Testing Library y Matchers", "dia_3": "End-to-End Testing: Playwright e internals de ejecución asíncrona", "dia_4": "Accesibilidad (a11y) técnica y ARIA patterns", "dia_5": "Hito: Senior Frontend Engineer (React/TypeScript)" }
+        },
+        "mes_4_fullstack_integration_y_modern_java": {
+          "semana_1": { "dia_1": "BFF (Backend for Frontend) Pattern y API Composition", "dia_2": "GraphQL Internals: Schema, Resolvers y Scalars", "dia_3": "N+1 Problem en GraphQL y uso de DataLoaders", "dia_4": "Seguridad en GraphQL: Query Depth y Cost Analysis", "dia_5": "Integración de WebSockets (STOMP) para sincronización de estado" },
+          "semana_2": { "dia_1": "Java 21+: Pattern Matching para tipos y Sealed Classes", "dia_2": "Virtual Threads (Project Loom) en aplicaciones de alta concurrencia", "dia_3": "Foreign Function & Memory API (Project Panama)", "dia_4": "Estrategias de Serialización: Protobuf vs JSON vs Avro", "dia_5": "GraalVM Native Images: Compilación AOT para reducción de Cold Start" },
+          "semana_3": { "dia_1": "Micro-Frontends: Module Federation e internals de Webpack/Vite", "dia_2": "State Synchronization entre Backend y Frontend (Webhooks)", "dia_3": "Arquitectura Event-Driven en el navegador", "dia_4": "Monorepos: Turborepo y Nx para Java/React", "dia_5": "Despliegue de SPAs en CDNs y estrategias de invalidación de caché" },
+          "semana_4": { "dia_1": "CI/CD para Fullstack: GitHub Actions avanzadas y Reusable Workflows", "dia_2": "Contenedores Multi-stage optimizados (Java + Node binaries)", "dia_3": "Monitoreo Fullstack: Sentry y OpenTelemetry Instrumentation", "dia_4": "Documentación de arquitectura C4 aplicada a sistemas integrados", "dia_5": "Hito Final: Ingeniero de Software Fullstack Senior" }
+        },
+        "mes_5_react_avanzado_y_patrones_de_renderizado": {
+          "semana_1": { "dia_1": "Compound Components y Control Props", "dia_2": "Higher Order Components (HOC) vs Render Props", "dia_3": "Estrategias de Inyección de Dependencias en React", "dia_4": "Slots y Componentes Polimórficos con TS", "dia_5": "Concepto: Patrones de Diseño Estructural en el Frontend" },
+          "semana_2": { "dia_1": "Server Components (RSC) e internals de Serialización", "dia_2": "Streaming SSR y Suspense for Data Fetching", "dia_3": "Hydration Errors y resolución de desajustes de estado", "dia_4": "Next.js App Router: Layouts y Server Actions", "dia_5": "Concepto: Arquitectura de Renderizado Híbrido" },
+          "semana_3": { "dia_1": "Gestión de Estado Atómico: Recoil/Jotai internals", "dia_2": "XState: Máquinas de Estado para lógica compleja", "dia_3": "Sincronización de estado entre pestañas (BroadcastChannel)", "dia_4": "Web Workers para procesamiento pesado en el cliente", "dia_5": "Concepto: Finite State Machines aplicadas a la UI" },
+          "semana_4": { "dia_1": "Micro-Frontends: Runtime Integration vs Build-time", "dia_2": "Module Federation y compartición de dependencias", "dia_3": "Isolation de estilos: Shadow DOM y CSS-in-JS", "dia_4": "Estrategias de despliegue Blue-Green en Frontend", "dia_5": "Hito: Principal Frontend Architect" }
+        },
+        "mes_6_seguridad_ofensiva_y_hacking_etico_para_devs": {
+          "semana_1": { "dia_1": "Análisis de Binarios y Decompilación de JARs", "dia_2": "Ataques de Inyección NoSQL y GraphQL", "dia_3": "Insecure Deserialization avanzada (Gadget Chains)", "dia_4": "Vulnerabilidades en XML: XXE (External Entities)", "dia_5": "Concepto: Ingeniería Inversa de Aplicaciones Java" },
+          "semana_2": { "dia_1": "JWT Side-channel attacks e Invalidation bypass", "dia_2": "OIDC Session Management y Front-channel logout", "dia_3": "Ataques a OAuth2: Redirect URI Manipulation", "dia_4": "Clickjacking y secuestro de puntero", "dia_5": "Concepto: Criptoanálisis aplicado a Tokens de Acceso" },
+          "semana_3": { "dia_1": "Pruebas de Pentesting con OWASP ZAP", "dia_2": "Fuzzing de APIs y descubrimiento de endpoints ocultos", "dia_3": "Broken Object Level Authorization (BOLA)", "dia_4": "SSRF (Server-Side Request Forgery) en entornos Cloud", "dia_5": "Concepto: Auditoría de Seguridad de Caja Negra" },
+          "semana_4": { "dia_1": "Threat Modeling: Metodología STRIDE", "dia_2": "Hardening de la JVM y Security Managers", "dia_3": "Implementación de WAF (Web Application Firewall)", "dia_4": "Compliance: GDPR/PCI-DSS desde el código", "dia_5": "Hito: Experto en Seguridad Defensiva y Ofensiva" }
+        },
+        "mes_7_sql_mastery_y_alta_disponibilidad": {
+          "semana_1": { "dia_1": "Réplicas de lectura y balanceo de carga", "dia_2": "Replicación Síncrona vs Asíncrona: Pros y contras", "dia_3": "Logical vs Physical Replication en Postgres", "dia_4": "Estrategias de Failover y Quorum", "dia_5": "Concepto: Topologías de Alta Disponibilidad para SQL" },
+          "semana_2": { "dia_1": "Vertical vs Horizontal Sharding", "dia_2": "Consistencia Eventual vs Consistencia Fuerte", "dia_3": "Teorema de CAP aplicado a bases relacionales", "dia_4": "Distributed Transactions y 2PC (Two-Phase Commit)", "dia_5": "Concepto: Escalabilidad de Datos a nivel de Petabytes" },
+          "semana_3": { "dia_1": "Optimización de Storage: Compresión y Tipos de Datos", "dia_2": "Vacuuming e internals de limpieza en Postgres", "dia_3": "Bloat en índices y estrategias de reindexación", "dia_4": "Particionamiento por rango, lista y hash", "dia_5": "Concepto: Mantenimiento de Bases de Datos de Alto Tráfico" },
+          "semana_4": { "dia_1": "SQL vs NoSQL: ¿Cuándo usar NewSQL (CockroachDB)?", "dia_2": "Time-Series Data: TimescaleDB internals", "dia_3": "Búsqueda Vectorial (pgvector) para IA", "dia_4": "Query Optimization en entornos distribuidos", "dia_5": "Hito: Database Reliability Engineer (DBRE)" }
+        },
+        "mes_8_comunicaciones_asincronas_y_streaming_avanzado": {
+          "semana_1": { "dia_1": "Kafka Internals: El Log segmentado y retención", "dia_2": "Zero-copy en Kafka y optimización de red", "dia_3": "Kafka Connect: Source y Sink Connectors", "dia_4": "Kafka Streams: Stateless vs Stateful processing", "dia_5": "Concepto: Ingeniería de Flujos de Datos en Tiempo Real" },
+          "semana_2": { "dia_1": "RabbitMQ Cluster: Shovel y Federation plugins", "dia_2": "Estrategias de ruteo complejo: Topic vs Headers", "dia_3": "Manejo de prioridad de mensajes y TTL", "dia_4": "Lazy Queues e impacto en memoria", "dia_5": "Concepto: Topologías de Mensajería Empresarial" },
+          "semana_3": { "dia_1": "gRPC Internals: Protobuf y HTTP/2 Framing", "dia_2": "Unary vs Streaming (Client, Server, Bidirectional)", "dia_3": "gRPC Interceptors y Metadata", "dia_4": "Load Balancing de gRPC con Service Meshes", "dia_5": "Concepto: Protocolos de Comunicación de Baja Latencia" },
+          "semana_4": { "dia_1": "WebSockets vs WebTransport", "dia_2": "RRSocket: Reactive Streams sobre la red", "dia_3": "Comparativa: Pub/Sub en Cloud (SNS/SQS vs Kafka)", "dia_4": "Integración de eventos con Webhooks seguros", "dia_5": "Hito: Arquitecto de Sistemas de Mensajería" }
+        },
+        "mes_9_observabilidad_y_sre_avanzado": {
+          "semana_1": { "dia_1": "OpenTelemetry: Tracing, Metrics y Logs (Otlp)", "dia_2": "Propagación de contexto B3 vs W3C", "dia_3": "Muestreo de Traces: Head-based vs Tail-based", "dia_4": "Custom Spans e instrumentación manual", "dia_5": "Concepto: Trazabilidad Distribuida de Extremo a Extremo" },
+          "semana_2": { "dia_1": "Prometheus: PromQL avanzado y funciones de tasa", "dia_2": "Alertmanager e inhibición de alertas", "dia_3": "Grafana: Diseño de Dashboards para Golden Signals", "dia_4": "SLIs, SLOs y Error Budgets técnicos", "dia_5": "Concepto: Gestión del Rendimiento basada en Datos" },
+          "semana_3": { "dia_1": "Log Aggregation: El stack Grafana Loki", "dia_2": "Estructuración de Logs (JSON) y búsqueda indexada", "dia_3": "Análisis de Heap Dumps y Memory Leaks en prod", "dia_4": "Continuous Profiling con Pyroscope", "dia_5": "Concepto: Diagnóstico de Sistemas en Tiempo de Ejecución" },
+          "semana_4": { "dia_1": "Chaos Engineering: Chaos Monkey e internals", "dia_2": "Post-mortems técnicos y análisis de causa raíz", "dia_3": "Automatización de Runbooks", "dia_4": "Cost Optimization en Observabilidad", "dia_5": "Hito: Site Reliability Engineer Senior" }
+        },
+        "mes_10_java_vanguardia_y_performance_tuning": {
+          "semana_1": { "dia_1": "Project Loom: Virtual Threads vs Platform Threads", "dia_2": "Scoped Values y Structured Concurrency", "dia_3": "Contention en Virtual Threads y Pinning", "dia_4": "Migración de ThreadLocal a ScopedValues", "dia_5": "Concepto: Concurrencia Ligera en la JVM" },
+          "semana_2": { "dia_1": "Project Panama: Acceso a memoria off-heap", "dia_2": "Llamadas a librerías nativas (C/C++) sin JNI", "dia_3": "Vector API: Operaciones SIMD en Java", "dia_4": "Layout de memoria y alineación de datos", "dia_5": "Concepto: Computación de Alto Rendimiento con Java" },
+          "semana_3": { "dia_1": "ZGC y Shenandoah: Garbage Collectors de baja latencia", "dia_2": "Tuning de G1 para grandes heaps", "dia_3": "JIT Compilation: C1, C2 e Intrinsics", "dia_4": "GraalVM PGO (Profile-Guided Optimization)", "dia_5": "Concepto: Optimización Extrema del Runtime de Java" },
+          "semana_4": { "dia_1": "Native Images: Static Analysis y Reflection configuration", "dia_2": "Java Agent Development: Manipulación de Bytecode", "dia_3": "JMHT (Java Microbenchmark Harness) avanzado", "dia_4": "Modern Garbage Collection Tuning", "dia_5": "Hito: Java Performance Engineer" }
+        },
+        "mes_11_patrones_de_diseno_distribuido_y_cloud_native": {
+          "semana_1": { "dia_1": "Saga Pattern: Choreography vs Orchestration", "dia_2": "Outbox Pattern para consistencia transaccional", "dia_3": "CQRS avanzado con Event Sourcing", "dia_4": "Snapshotting en Event Stores", "dia_5": "Concepto: Consistencia en Sistemas Desacoplados" },
+          "semana_2": { "dia_1": "Circuit Breaker e internals de State Machine", "dia_2": "Bulkhead e Isolation de recursos", "dia_3": "Backoff y Jitter en estrategias de reintento", "dia_4": "Sidecar Pattern e internals de Service Mesh", "dia_5": "Concepto: Resiliencia en Arquitecturas de Microservicios" },
+          "semana_3": { "dia_1": "Serverless Internals: Knative y AWS Lambda", "dia_2": "Cold Start Optimization y SnapStart", "dia_3": "Infrastructure as Code (IaC): Terraform vs Pulumi", "dia_4": "GitOps: ArgoCD e internals de reconciliación", "dia_5": "Concepto: Automatización de Infraestructura Definida por Software" },
+          "semana_4": { "dia_1": "FinOps: Monitoreo de costos de infraestructura", "dia_2": "Cloud Storage Internals (S3/Azure Blob)", "dia_3": "Edge Computing y Cloudflare Workers", "dia_4": "Multi-region Deployment strategies", "dia_5": "Hito: Cloud Native Architect" }
+        },
+        "mes_12_arquitectura_empresarial_y_liderazgo_tecnico": {
+          "semana_1": { "dia_1": "Enterprise Integration Patterns (EIP) avanzados", "dia_2": "Estrategias de Migración: Strangler Fig Pattern", "dia_3": "Legacy Modernization: Refactorización de Mainframes", "dia_4": "API Governance y Management estructural", "dia_5": "Concepto: Evolución de Sistemas de Gran Escala" },
+          "semana_2": { "dia_1": "Diseño de Sistemas (System Design): Escalando a 100M usuarios", "dia_2": "Caché de múltiples niveles: L1, L2, CDN, Browser", "dia_3": "Balanceo de carga: L4 vs L7 internals", "dia_4": "Algoritmos de Consenso: Raft vs Paxos", "dia_5": "Concepto: Fundamentos de Sistemas Distribuidos Globales" },
+          "semana_3": { "dia_1": "Liderazgo Técnico: Code Reviews como mentoría", "dia_2": "RFCs y Documentación de Decisiones Arquitecturales (ADR)", "dia_3": "Gestión de Deuda Técnica y Priorización", "dia_4": "Métricas de Ingeniería: DORA Metrics", "dia_5": "Concepto: Cultura de Ingeniería de Clase Mundial" },
+          "semana_4": { "dia_1": "Presentación de Arquitecturas Complejas", "dia_2": "Estimación de costos de sistemas a gran escala", "dia_3": "Ética en la Ingeniería de Software", "dia_4": "Plan de Carrera: Staff Engineer y más allá", "dia_5": "Hito Final Año 3: Staff Software Engineer / Arquitecto de Soluciones Senior" }
+        }
+      },
+      "anio_4_ingenieria_de_sistemas_globales": {
+        "mes_1_kubernetes_y_orquestacion_internals": {
+          "semana_1": { "dia_1": "Arquitectura de Control Plane vs Data Plane", "dia_2": "etcd: Consenso y almacenamiento de estado del clúster", "dia_3": "Kubelet e internals de la API de Cri-O/Containerd", "dia_4": "Ciclo de vida del Pod: Del YAML al Sandbox de red", "dia_5": "Concepto: Scheduling Algorithms y Taints/Tolerations profundos" },
+          "semana_2": { "dia_1": "Networking en K8s: CNI (Container Network Interface) e IPAM", "dia_2": "Service Mesh: Istio e internals del Proxy Envoy", "dia_3": "Ingress Controllers vs Gateway API", "dia_4": "Network Policies y Zero Trust a nivel de Pod", "dia_5": "Concepto: Abstracción de Red y Service Discovery Distribuido" },
+          "semana_3": { "dia_1": "Custom Resource Definitions (CRDs) y Controllers", "dia_2": "Operator Pattern: Automatizando el conocimiento operativo", "dia_3": "Admission Controllers y mutación de recursos", "dia_4": "Horizontal vs Vertical Pod Autoscaling internals", "dia_5": "Concepto: Extensibilidad del Plano de Control de Kubernetes" },
+          "semana_4": { "dia_1": "Storage Class, PV y PVC: CSI (Container Storage Interface)", "dia_2": "Seguridad de Clúster: RBAC y Pod Security Standards", "dia_3": "Helm y Kustomize para gestión de flujos complejos", "dia_4": "Multi-cluster y Service Mirroring", "dia_5": "Hito: Cloud Infrastructure Architect (K8s Expert)" }
+        },
+        "mes_2_big_data_y_procesamiento_masivo_para_java_devs": {
+          "semana_1": { "dia_1": "Ecosistema Apache Hadoop: HDFS e internals de bloques", "dia_2": "YARN: Gestión de recursos en clústeres masivos", "dia_3": "Apache Spark Internals: RDDs y DataFrames asíncronos", "dia_4": "Spark SQL y optimización Catalyst", "dia_5": "Concepto: Computación Distribuida y Particionamiento de Datos" },
+          "semana_2": { "dia_1": "Procesamiento de Flujos: Apache Flink vs Spark Streaming", "dia_2": "Event Time vs Processing Time y Manejo de Watermarks", "dia_3": "Stateful Stream Processing y Checkpointing", "dia_4": "Windowing avanzado en flujos infinitos", "dia_5": "Concepto: Semántica de Procesamiento Exactly-Once" },
+          "semana_3": { "dia_1": "Bases de Datos NoSQL: Cassandra Internals (LSM Trees)", "dia_2": "Estrategias de compactación y Read Repair", "dia_3": "Arquitecturas Lambda vs Kappa", "dia_4": "Data Lakes: Delta Lake e internals de ACID sobre S3", "dia_5": "Concepto: Consistencia en Almacenamiento No-Relacional" },
+          "semana_4": { "dia_1": "Apache Airflow: Orquestación de Data Pipelines", "dia_2": "Serialización masiva con Parquet y Avro", "dia_3": "Integración de Java con Big Data Engines", "dia_4": "Estrategias de Shuffling y Data Skew", "dia_5": "Hito: Big Data Engineer / Data Architect" }
+        },
+        "mes_3_inteligencia_artificial_e_integracion_llm": {
+          "semana_1": { "dia_1": "Fundamentos de Machine Learning para Ingenieros", "dia_2": "Vectores y Embeddings: Representación matemática de datos", "dia_3": "Bases de Datos Vectoriales: Pinecone, Milvus e internals", "dia_4": "Similitud del Coseno y algoritmos de búsqueda ANN", "dia_5": "Concepto: Recuperación de Información de Alta Dimensionalidad" },
+          "semana_2": { "dia_1": "RAG (Retrieval-Augmented Generation) avanzado", "dia_2": "LangChain4J: Orquestación de LLMs en el ecosistema Java", "dia_3": "Prompt Engineering técnico: Chain of Thought y ReAct", "dia_4": "Fine-tuning conceptual vs Prompt Injection defense", "dia_5": "Concepto: Integración de Modelos de Lenguaje en Aplicaciones Enterprise" },
+          "semana_3": { "dia_1": "Arquitecturas Agentic: Agentes autónomos que ejecutan código", "dia_2": "Function Calling e internals de Tool Binding", "dia_3": "Evaluación de LLMs: Ragas y métricas de fidelidad", "dia_4": "Guardrails para IA: Control de sesgos y alucinaciones", "dia_5": "Concepto: Sistemas de Decisión Basados en IA" },
+          "semana_4": { "dia_1": "Despliegue de Modelos: Local (Ollama) vs Cloud APIs", "dia_2": "Optimización de inferencia: Cuantización y Onnx", "dia_3": "Manejo de estados de chat masivos", "dia_4": "Privacidad de datos en la era de la IA", "dia_5": "Hito: AI Implementation Engineer (Senior)" }
+        },
+        "mes_4_la_cima_staff_engineering_y_sistemas_globales": {
+          "semana_1": { "dia_1": "Diseño de Sistemas: Escalando a Billones de peticiones", "dia_2": "Global Load Balancing (GSLB) y Anycast", "dia_3": "Edge Computing avanzado y WebAssembly (Wasm)", "dia_4": "Estrategias de Cache Global y consistencia de CDN", "dia_5": "Concepto: Arquitectura de Sistemas de Grado Internet" },
+          "semana_2": { "dia_1": "Algoritmos de Consenso: Paxos, Raft y Gossip Protocols", "dia_2": "Relojes Lógicos: Lamport y Vector Clocks", "dia_3": "Sistemas de Archivos Distribuidos (S3 internals)", "dia_4": "Conflict-free Replicated Data Types (CRDTs)", "dia_5": "Concepto: Fundamentos Teóricos de la Computación Distribuida" },
+          "semana_3": { "dia_1": "Liderazgo Técnico: Definiendo la Visión de Producto", "dia_2": "Arquitectura de Plataforma (Platform Engineering)", "dia_3": "Internal Developer Portals (Backstage internals)", "dia_4": "Gestión de Incidentes Mayores y Post-mortem ejecutivo", "dia_5": "Concepto: Cultura de Ingeniería de Alto Impacto" },
+          "semana_4": { "dia_1": "Proyecto Final: Sistema de Pago Global Distribuido", "dia_2": "Defensa Técnica ante Comité de Arquitectura", "dia_3": "Optimización de Costos (FinOps) a nivel de infraestructura", "dia_4": "Mentoring y formación de equipos de alto rendimiento", "dia_5": "GRAN HITO FINAL: Staff Software Engineer / CTO of a Startup" }
+        },
+        "mes_5_arquitecturas_multi_region_y_DRP": {
+          "semana_1": { "dia_1": "Latencia Global: Velocidad de la luz y ruteo Anycast", "dia_2": "Global Server Load Balancing (GSLB) e internals", "dia_3": "Estrategias de Despliegue: Active-Active vs Active-Passive", "dia_4": "Replicación de datos Cross-Region y Conflict Resolution", "dia_5": "Concepto: Diseño de Sistemas con Disponibilidad de 5 Nueves (99.999%)" },
+          "semana_2": { "dia_1": "Disaster Recovery Planning (DRP): RTO y RPO", "dia_2": "Chaos Engineering en Producción: Inyección de latencia de red", "dia_3": "Circuit Breakers de infraestructura y Cascading Failures", "dia_4": "Estrategias de Cell-based Architecture para aislamiento", "dia_5": "Concepto: Resiliencia Ante Desastres de Región Completa" },
+          "semana_3": { "dia_1": "Edge Computing: Cloudflare Workers y AWS CloudFront Functions", "dia_2": "WebAssembly (Wasm) en el Edge: Ejecución de código cercano al usuario", "dia_3": "Caché Jerárquico: Browser -> CDN -> Edge -> Origin", "dia_4": "Sincronización de estado en el Edge", "dia_5": "Concepto: Computación Distribuida en la Periferia de la Red" },
+          "semana_4": { "dia_1": "Optimización de costos en tráfico multi-región (Egress fees)", "dia_2": "Compliance de datos soberanos (GDPR/Localización)", "dia_3": "Simulacros de Failover real (Game Days)", "dia_4": "Documentación de topologías globales", "dia_5": "Hito: Global Solutions Architect" }
+        },
+        "mes_6_ingenieria_de_plataforma_y_developer_experience": {
+          "semana_1": { "dia_1": "Internal Developer Platforms (IDP): El fin del ticket de infraestructura", "dia_2": "Backstage.io: Centralización de servicios y documentación", "dia_3": "Software Templates: Estandarización de microservicios", "dia_4": "Self-service Infrastructure con Terraform y Crossplane", "dia_5": "Concepto: Reducción de la Carga Cognitiva del Desarrollador" },
+          "semana_2": { "dia_1": "GitOps Avanzado: Reconciliación de estado con Flux y ArgoCD", "dia_2": "Progressive Delivery: Canary Releases e internals de Flagger", "dia_3": "Feature Flags como infraestructura (LaunchDarkly/Unleash)", "dia_4": "A/B Testing a nivel de infraestructura", "dia_5": "Concepto: Entrega Continua de Alta Precisión" },
+          "semana_3": { "dia_1": "FinOps: Etiquetado de recursos y visibilidad de costos", "dia_2": "Automatización de limpieza de recursos (Janitor patterns)", "dia_3": "Políticas como código (OPA - Open Policy Agent)", "dia_4": "Gobierno de clústeres de Kubernetes a gran escala", "dia_5": "Concepto: Eficiencia Operativa y Financiera en la Nube" },
+          "semana_4": { "dia_1": "Métricas de Developer Velocity (DORA Metrics)", "dia_2": "Construcción de CLI internas para el equipo", "dia_3": "Onboarding automatizado de ingenieros", "dia_4": "Evolución de la plataforma según feedback", "dia_5": "Hito: Platform Engineer Principal" }
+        },
+        "mes_7_web3_y_sistemas_descentralizados_para_ingenieros": {
+          "semana_1": { "dia_1": "Fundamentos de Criptografía de Curva Elíptica (ECC)", "dia_2": "Estructura de Bloques: Merkle Trees e internals de Inmutabilidad", "dia_3": "Algoritmos de Consenso: Proof of Stake (PoS) vs BFT", "dia_4": "Anatomía de una transacción firmada", "dia_5": "Concepto: Teoría de Juegos aplicada a Sistemas Distribuidos" },
+          "semana_2": { "dia_1": "Smart Contracts: Lógica de ejecución en entornos aislados", "dia_2": "Ethereum Virtual Machine (EVM) internals", "dia_3": "Gas y optimización de ejecución asíncrona en cadena", "dia_4": "Oráculos: Conectando la Blockchain con datos del mundo real", "dia_5": "Concepto: Computación Determinística Global" },
+          "semana_3": { "dia_1": "Almacenamiento Descentralizado: IPFS e internals de Content Addressing", "dia_2": "Identidad Descentralizada (DID) y Verifiable Credentials", "dia_3": "Zero Knowledge Proofs (ZKP): Privacidad matemática", "dia_4": "Integración de Java/Spring con Web3 (Web3j)", "dia_5": "Concepto: Arquitecturas de Confianza Cero (Zero Trust) Absoluta" },
+          "semana_4": { "dia_1": "Seguridad en Smart Contracts: Reentrancy y Logic errors", "dia_2": "Puentes entre redes (Bridges) y riesgos de seguridad", "dia_3": "Análisis de protocolos DeFi desde la ingeniería", "dia_4": "DAOs: Gobernanza programable", "dia_5": "Hito: Blockchain Systems Architect" }
+        },
+        "mes_8_la_cima_liderazgo_tecnico_y_staff_engineer": {
+          "semana_1": { "dia_1": "El rol del Staff Engineer: Influencia sin autoridad", "dia_2": "Escritura de RFCs (Request for Comments) de alto impacto", "dia_3": "Architecture Decision Records (ADR) como legado", "dia_4": "Gestión de la Deuda Técnica Estratégica", "dia_5": "Concepto: Liderazgo Técnico de Gran Alcance" },
+          "semana_2": { "dia_1": "System Design Interview (Nivel Elite): Escalando a Billones", "dia_2": "Estimación de costos de sistemas a escala masiva", "dia_3": "Evaluación de Build vs Buy: Análisis de riesgos", "dia_4": "Estrategias de Modernización de Monolitos Críticos", "dia_5": "Concepto: Toma de Decisiones Arquitecturales de Alto Riesgo" },
+          "semana_3": { "dia_1": "Mentoring y Sponsoring: Multiplicando el talento", "dia_2": "Cultura de Post-mortems No-Punitivos", "dia_3": "Comunicación con Stakeholders No-Técnicos", "dia_4": "Definición de Roadmaps Tecnológicos a 3 años", "dia_5": "Concepto: Ingeniería Orientada al Valor de Negocio" },
+          "semana_4": { "dia_1": "Proyecto Final de Graduación: Diseño de un Sistema Global", "dia_2": "Defensa de Arquitectura ante Panel de Expertos", "dia_3": "Ética en la IA y Responsabilidad Social del Ingeniero", "dia_4": "Plan de Aprendizaje Continuo Post-Graduación", "dia_5": "GRAN HITO FINAL: GRADUACIÓN STAFF SOFTWARE ENGINEER" }
+        },
+        "mes_9_computacion_distribuida_teorica_y_aplicada": {
+          "semana_1": { "dia_1": "Modelos de Tiempo: Lamport Timestamps e Interval Tree", "dia_2": "Algoritmos de Consenso: Raft vs Multi-Paxos", "dia_3": "Gossip Protocols y propagación de estados epidémicos", "dia_4": "Vector Clocks y resolución de conflictos estructurales", "dia_5": "Concepto: Teorema de Imposibilidad FLP y seguridad en redes asíncronas" },
+          "semana_2": { "dia_1": "CRDTs (Conflict-free Replicated Data Types) en profundidad", "dia_2": "Operational Transformation (OT) vs CRDT", "dia_3": "Sistemas de Archivos Distribuidos: Ceph y Lustre internals", "dia_4": "Consistencia Causal y Session Guarantees", "dia_5": "Concepto: Límites físicos de la consistencia en sistemas planetarios" },
+          "semana_3": { "dia_1": "Algoritmos de Sharding Dinámico y Consistent Hashing", "dia_2": "Distributed Locking: Redlock vs Zookeeper Recipes", "dia_3": "Protocolos de Quórum y Read/Write Concerns", "dia_4": "Sincronización de relojes: NTP vs PTP (Precision Time Protocol)", "dia_5": "Concepto: Ingeniería de Sistemas de Tolerancia a Particiones" },
+          "semana_4": { "dia_1": "Transacciones Distribuidas: 2PC vs 3PC vs Sagas", "dia_2": "Snapshot Isolation distribuido", "dia_3": "Arquitecturas de Base de Datos NewSQL internals", "dia_4": "Formal Verification de algoritmos con TLA+", "dia_5": "Hito: Distinguished Systems Engineer" }
+        },
+        "mes_10_seguridad_de_infraestructura_y_criptografia_cuantica": {
+          "semana_1": { "dia_1": "Hardware Security Modules (HSM) y CloudHSM", "dia_2": "Trusted Execution Environments (TEE) y Enclaves", "dia_3": "Cifrado Homomórfico: Computación sobre datos cifrados", "dia_4": "Zero Knowledge Proofs (ZKP) aplicados a identidad", "dia_5": "Concepto: Criptografía de Nueva Generación y Privacidad Computacional" },
+          "semana_2": { "dia_1": "Post-Quantum Cryptography (PQC): Algoritmos Lattice-based", "dia_2": "Perfect Forward Secrecy (PFS) a escala masiva", "dia_3": "Seguridad de Capa Física: MACsec e IPsec Internals", "dia_4": "Side-channel attacks: Mitigación de Spectre y Meltdown", "dia_5": "Concepto: Blindaje de Sistemas Críticos ante Computación Cuántica" },
+          "semana_3": { "dia_1": "Infraestructura como Código (IaC) Inmutable", "dia_2": "Seguridad de Suministros (Software Bill of Materials - SBOM)", "dia_3": "eBPF para observabilidad y seguridad en el Kernel", "dia_4": "Runtime Security en K8s: Falco e internals de syscall filtering", "dia_5": "Concepto: Seguridad Profunda Basada en el Kernel de Linux" },
+          "semana_4": { "dia_1": "Threat Hunting y análisis forense en sistemas distribuidos", "dia_2": "Red Teaming automatizado en pipelines de CI/CD", "dia_3": "Aislamiento de procesos: gVisor y Firecracker VMM", "dia_4": "Compliance as Code y Auditoría en Tiempo Real", "dia_5": "Hito: Arquitecto de Seguridad e Infraestructura Crítica" }
+        },
+        "mes_11_ingenieria_de_plataforma_y_computacion_serverless_extrema": {
+          "semana_1": { "dia_1": "Custom Kubernetes Schedulers: Diseño y despliegue", "dia_2": "Virtual Kubelet y abstracción de nodos infinitos", "dia_3": "Kubernetes Federation (Karmada) y Multi-cloud", "dia_4": "Service Mesh avanzada: Ambient Mesh (Sidecar-less)", "dia_5": "Concepto: Orquestación de Cómputo a Escala Global" },
+          "semana_2": { "dia_1": "Serverless Internals: Knative Serving vs Eventing", "dia_2": "Optimización de Cold Starts mediante Snapshotting (Firecracker)", "dia_3": "WebAssembly (Wasm) como el nuevo contenedor", "dia_4": "Diseño de APIs para Cloud-Native de baja latencia", "dia_5": "Concepto: Computación Efímera y Escalabilidad Infinita" },
+          "semana_3": { "dia_1": "Platform Engineering: Construyendo el Internal Developer Portal", "dia_2": "Abstracción de Infraestructura con Crossplane", "dia_3": "GitOps Avanzado: Reconciliación multi-clúster con ArgoCD", "dia_4": "FinOps: Algoritmos de predicción de costos y auto-scaling", "dia_5": "Concepto: Democratización de la Infraestructura en la Empresa" },
+          "semana_4": { "dia_1": "Service Level Objectives (SLO) basados en User Journeys", "dia_2": "Automatización de Runbooks con IA", "dia_3": "Gestión de Tráfico Global con Anycast y BGP", "dia_4": "Edge Computing avanzado: State at the Edge", "dia_5": "Hito: Principal Platform Engineer" }
+        },
+        "mes_12_el_zenith_staff_engineering_y_estrategia_tecnica": {
+          "semana_1": { "dia_1": "El rol de Staff/Principal Engineer: Influencia y Visión", "dia_2": "Redacción de RFCs de impacto organizacional", "dia_3": "Evaluación de Deuda Técnica vs Oportunidad de Mercado", "dia_4": "Gestión de Portafolio Tecnológico y Ciclo de Vida", "dia_5": "Concepto: Liderazgo Técnico de Gran Alcance (Multi-equipo)" },
+          "semana_2": { "dia_1": "System Design Nivel Elite: Diseño de un Sistema Planetario", "dia_2": "Análisis de Disponibilidad: De 4 nueves a 6 nueves", "dia_3": "Simulación de Fallos en Cascada y Blast Radius", "dia_4": "Criterios de Build vs Buy para Tecnologías Core", "dia_5": "Concepto: Arquitectura de Sistemas de Grado Internet" },
+          "semana_3": { "dia_1": "Estrategia de Datos Global: Soberanía y Latencia", "dia_2": "Cultura de Ingeniería de Alto Rendimiento", "dia_3": "Mentoría y Sponsoring: Creando el siguiente nivel de líderes", "dia_4": "Comunicación con el Board/Directorio (C-Level)", "dia_5": "Concepto: El Ingeniero como Socio Estratégico del Negocio" },
+          "semana_4": { "dia_1": "Proyecto Final: Defensa de Arquitectura de un Sistema Crítico", "dia_2": "Retrospectiva del Plan de 4 Años", "dia_3": "Ética en la Ingeniería de Software a Gran Escala", "dia_4": "Plan de Carrera: Fellow Engineer y Contribuciones a la Industria", "dia_5": "GRAN HITO FINAL: GRADUACIÓN COMO STAFF SOFTWARE ENGINEER" }
+        }
+      }
+    }
+  }
+}
