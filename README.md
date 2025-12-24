@@ -1,40 +1,64 @@
-# 🏗️ Java Engineering Roadmap System (v10.0)
+🏗# 🏗️ Engineering Tracker: Advanced Data Ecosystem (v11.0)
 **Architect:** Erika (Software Engineering Track)
 
-Este es un sistema de gestión de carrera profesional diseñado bajo principios sólidos de **Programación Orientada a Objetos (POO)** e integrado con **Inteligencia Artificial Generativa**. El sistema ahora no solo define la hoja de ruta, sino que actúa como un mentor activo que interactúa con el estudiante.
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Lombok](https://img.shields.io/badge/Lombok-red?style=for-the-badge&logo=Lombok&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
 
-## 🚀 Arquitectura Evolucionada
+A high-performance career management system engineered with **Spring Boot 3.x**, designed to transform a static 4-year roadmap into a dynamic, AI-integrated professional development búnker. This version marks the transition from flat-file persistence to a robust **PostgreSQL-driven architecture**.
 
-El sistema utiliza una arquitectura modular basada en contratos y desacoplamiento, ahora potenciada por **Spring AI**:
+---
 
-- **Abstracción & POO:** Uso de `CareerData` y servicios desacoplados para gestionar el estado del estudiante.
-- **AI Mentorship Layer:** Integración de **Google Gemini 1.5 Flash** para proporcionar feedback técnico en tiempo real basado en el roadmap.
-- **Contextual Awareness:** El sistema inyecta dinámicamente el progreso del usuario y el contenido del plan maestro en el prompt de la IA.
+## 🚀 Architectural Evolution: The "Clean Code" Shift
 
-## 🛠️ Stack Tecnológico
-- **Language:** Java 17+
-- **Framework:** Spring Boot 3.x
-- **AI Stack:** Spring AI + Google Gemini API
-- **Data:** JSON Persistence (Migrando a SQL para filtrado dinámico)
-- **Paradigm:** Object-Oriented Programming & AI-Driven Development
+Today's refactor focused on **Domain-Driven Design (DDD)** principles and internationalization, ensuring the system meets global engineering standards:
 
-## 🔬 Roadmap de Ingeniería (Upcoming Features)
-Estamos diseñando las siguientes optimizaciones de alto nivel:
+* **Standardized Domain Model:** Complete transition to English-only naming conventions for entities, services, and repositories, eliminating technical debt and "Spanglish" ambiguity.
+* **Intelligent Data Synchronization:** Implemented a `DatabaseInitializer` that performs an automated "Hydration" process. It validates the PostgreSQL state before triggering the `MigrationService`, preventing data duplication and optimizing startup time.
+* **Infrastructure Stabilization:** Resolved critical constructor mismatches and type-safety issues in the persistence layer.
+* **AI Contextual Bridge:** Re-engineered `PlanFunctions` into a database-backed `PlanAiService`. Instead of reading raw JSON bytes, it now leverages **Java Streams** to provide the AI with a structured, real-time context of the roadmap.
 
-1. **Token Optimization Engine (PROXIMAMENTE):** Implementación de filtrado granular vía SQL para inyectar únicamente el nodo técnico correspondiente al `AAAA/MM/DD` actual, reduciendo drásticamente el consumo de tokens y latencia.
-2. **Advanced Rate Limit Handling (PROXIMAMENTE):** Sistema de reintentos con *exponential backoff* y gestión proactiva de cuotas (Error 429) para asegurar la disponibilidad del servicio bajo alta demanda.
-3. **Deterministic Session Control:** Lógica de cierre de sesión basada en validación de objetivos diarios; la IA actuará como gatekeeper para avanzar al siguiente módulo.
+---
 
-## 📁 Estructura del Proyecto
+## 🛠️ Tech Stack & Key Components
+
+| Component | Technology | Role |
+| :--- | :--- | :--- |
+| **Language** | Java 17+ | Core logic and OOP principles |
+| **Framework** | Spring Boot 3.x | Application engine and dependency injection |
+| **Data Source** | PostgreSQL | Persistent storage for the 4-year roadmap |
+| **AI Integration** | Spring AI (Gemini Ready) | Contextual aware mentorship via Function Calling |
+| **Parser** | Jackson FasterXML | JSON-to-SQL ETL processing |
+
+---
+
+## 🔬 System Intelligence Roadmap (Upcoming)
+
+1. **Smart Sync Engine:** Moving from full-migration to "Check-sum" based updates to synchronize JSON changes without wiping the database.
+2. **Semantic Search (RAG):** Preparing the database for Vector search integration, allowing the AI to retrieve specific technical topics with high precision.
+3. **Career Analytics:** Activating the `CareerStats` module to track learning velocity and mastery levels.
+
+---
+
+## 📁 Standardized Project Structure
 
 ```text
 src/main/java/org/example/
-├── EngineeringController.java # API REST & AI Interaction
-├── PlanService.java           # Business Logic & Data Access
-├── CareerData.java            # Record: Student State & Progress
-└── PlanFunctions.java         # AI Tool Calling (Optional)
-
-src/main/resources/
-├── static/index.html          # Web Interface: UI Minimalista
-├── plan_maestro.json          # Roadmap de 4 años (Data Source)
-└── progreso.json              # Estado persistente del estudiante
+├── config/
+│   └── DatabaseInitializer.java # Smart Startup Sync Logic
+├── controller/
+│   └── EngineeringController.java # RESTful API Endpoints
+├── model/
+│   ├── PlanContent.java         # Primary Entity (JPA Mapped)
+│   └── CareerStats.java         # Progress Persistence Draft
+├── repository/
+│   └── PlanRepository.java      # Data Access Layer (Spring Data JPA)
+└── service/
+    ├── PlanService.java         # Core Business Logic
+    ├── MigrationService.java    # JSON ETL & Database Hydration
+    └── PlanAiService.java       # AI Context/Function Provider
